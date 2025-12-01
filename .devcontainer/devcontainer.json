@@ -1,0 +1,9 @@
+{
+  "name": "MC Docker (Minimum)",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "mc_min",
+  "workspaceFolder": "/app",
+  "remoteUser": "root",
+  "shutdownAction": "stopCompose",
+  "forwardPorts": [25565, 25575, 25580]
+}
